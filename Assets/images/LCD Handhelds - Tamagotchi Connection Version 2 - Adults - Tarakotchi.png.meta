@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: f6b27dfcef4d6d64790a40e96f2af795
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4186017686914801118
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_0
+  - first:
+      213: -3706449826637963327
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_1
+  - first:
+      213: -5695375238115882457
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_2
+  - first:
+      213: 2002096686100449554
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_3
+  - first:
+      213: 8691504597617967760
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_4
+  - first:
+      213: 623950573492957501
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_5
+  - first:
+      213: 4370724102157909162
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_6
+  - first:
+      213: -361597976007804207
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_7
+  - first:
+      213: -6377120018195835368
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_8
+  - first:
+      213: 5347020238786127464
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_9
+  - first:
+      213: -457975072107825191
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_10
+  - first:
+      213: -7412670106285714815
+    second: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 351
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222e0fb971748e5c0800000000000000
+      internalID: -4186017686914801118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 351
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf9f61358b009cc0800000000000000
+      internalID: -3706449826637963327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 351
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a0c857566f5f0b0800000000000000
+      internalID: -5695375238115882457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_3
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 351
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21901051450e8cb10800000000000000
+      internalID: 2002096686100449554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 351
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09281b8c16d6e9870800000000000000
+      internalID: 8691504597617967760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 351
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31f272adb7b8a800800000000000000
+      internalID: 623950573492957501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 308
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac3c50f96ee7ac30800000000000000
+      internalID: 4370724102157909162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_7
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 308
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dafd808e885bfaf0800000000000000
+      internalID: -361597976007804207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_8
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 307
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8169761812bef77a0800000000000000
+      internalID: -6377120018195835368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_9
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 307
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866eba3d39e643a40800000000000000
+      internalID: 5347020238786127464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_10
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 306
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7770f2912f4a9f0800000000000000
+      internalID: -457975072107825191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_11
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 307
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182dea5ffc7e02990800000000000000
+      internalID: -7412670106285714815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e0c53eb36262ab4f9bb739959c4a763
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":10.0},"gridSpriteSize":{"x":49.0,"y":38.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_0: -4186017686914801118
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_1: -3706449826637963327
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_10: -457975072107825191
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_11: -7412670106285714815
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_2: -5695375238115882457
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_3: 2002096686100449554
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_4: 8691504597617967760
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_5: 623950573492957501
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_6: 4370724102157909162
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_7: -361597976007804207
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_8: -6377120018195835368
+      LCD Handhelds - Tamagotchi Connection Version 2 - Adults - Tarakotchi_9: 5347020238786127464
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
