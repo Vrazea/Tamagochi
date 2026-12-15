@@ -1,9 +1,16 @@
-using System;
+
 using UnityEngine;
 using UnityEngine.UI;
+using Random = System.Random;
+
 public class GaugeController : MonoBehaviour
 {
-    [SerializeField] private Image fillingGauge;
+    public int gaugeChosen = 0;
+    
+    public Image[] fillingGauge = { fillingGauge1, fillingGauge2, fillingGauge3 };
+    public static Image fillingGauge1;
+    public static Image fillingGauge2;
+    public static Image fillingGauge3;
     
     [SerializeField] private float satisfactionMax = 100f;
     [SerializeField] private float speedMax = 5f;
@@ -12,52 +19,53 @@ public class GaugeController : MonoBehaviour
     
     
     float currentSatisfaction;
-    float targetSatisfaction;
+    float targetFill;
     
     private bool isGameOver = false;
 
     private int Timer = 0;
+
     
     void Start()
     {
-        currentSatisfaction = satisfactionMax * 0.50f;
-        targetSatisfaction = currentSatisfaction / satisfactionMax;
+        for (int a = 0; a == 3; a++)
+        {
+            currentSatisfaction = satisfactionMax * 1.0f;
+            targetFill = currentSatisfaction / satisfactionMax;
 
-        fillingGauge.fillAmount = targetSatisfaction;
-        isGameOver = false;
+            fillingGauge[a].fillAmount = targetFill;
+            isGameOver = false;
+            
+        }
     }
 
     void Update()
     {
-        if (fillingGauge.fillAmount < 0.01f && !isGameOver)
+        for (int i = 0; i == 3; i++)
         {
-            isGameOver = true;
-            GameManager.GameOver();
+            if (fillingGauge[i].fillAmount < 0.01f && !isGameOver)
+            {
+                isGameOver = true;
+                GameManager.GameOver();
+            }
+            if(!Mathf.Approximately(fillingGauge[i].fillAmount, targetFill))
+            {
+                fillingGauge[i].fillAmount = Mathf.Lerp(fillingGauge[i].fillAmount, targetFill, Time.deltaTime * speedMax);
+            }
         }
-        if(!Mathf.Approximately(fillingGauge.fillAmount, targetSatisfaction))
-        {
-            fillingGauge.fillAmount = Mathf.Lerp(fillingGauge.fillAmount, targetSatisfaction, Time.deltaTime * speedMax);
-        }
-        
     }
 
     void FixedUpdate()
     {
-        
-        
-        
-        
-        
-        
-        
+        Gaugeminus();
     }
-
-
+    
     public void Gaugeminus()
     {
-        if (Timer >= 150 )
+        if (Timer >= 200 )
         {
-            ModifierSatisfaction(-5);
+            gaugeChosen = UnityEngine.Random.Range(0, 3);
+            ModifierSatisfaction(-50);
             Timer = 0;
         }
         else
@@ -70,8 +78,8 @@ public class GaugeController : MonoBehaviour
     public void ModifierSatisfaction(float amount)
     {
         currentSatisfaction = Mathf.Clamp(currentSatisfaction + amount, 0f, satisfactionMax);
-        targetSatisfaction = currentSatisfaction / satisfactionMax;
-        Debug.Log(fillingGauge.fillAmount);
+        targetFill = currentSatisfaction / satisfactionMax ;
+        fillingGauge[gaugeChosen].fillAmount = targetFill;
     }
     
     
