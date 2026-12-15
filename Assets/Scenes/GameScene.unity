@@ -1214,7 +1214,7 @@ MonoBehaviour:
   sleepButton: {fileID: 491233842}
   washButton: {fileID: 1553350573}
   gauge: {fileID: 189873058}
-  addedAmount: 2
+  addedAmount: 50
 --- !u!1 &1144353537
 GameObject:
   m_ObjectHideFlags: 0
